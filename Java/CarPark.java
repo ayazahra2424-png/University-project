@@ -64,3 +64,32 @@ public class CarPark {
         return Fees;
   }    
 }
+package edu.zuj.week8.task2.oop;
+
+
+public class CarParkTest {
+    public static void main(String[] args) {
+     CarPark[] CP = new CarPark[3];
+
+        
+        CP[0] = new CarPark("A", 2);
+        CP[1] = new CarPark("B", 3);
+        CP[2] = new CarPark("C", 4);
+
+        
+        printTotalPrice(CP);   
+    }
+public static void printTotalPrice(CarPark[] CP) {
+
+        double Total = 0;
+
+        Total = CP[0].CalculateFees()
+              + CP[1].CalculateFees()
+              + CP[2].CalculateFees();
+
+        System.out.println("Total Price = " + Total + " JD");
+    }
+
+    
+}
+     
